@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<project>
+  <fileVersion>2</fileVersion>
+  <fileChecksum>467980615</fileChecksum>
+  <configuration>
+    <name>Debug</name>
+    <outputs>
+      <file>$PROJ_DIR$\Debug\Obj\user_uart2.o</file>
+      <file>$PROJ_DIR$\User\Include\set_funtion.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\main.o</file>
+      <file>$PROJ_DIR$\FWLib\Include\stm8s_conf.h</file>
+      <file>$TOOLKIT_DIR$\inc\c\ycheck.h</file>
+      <file>$PROJ_DIR$\Main\var.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\stm8s_uart2.pbi</file>
+      <file>$PROJ_DIR$\Debug\Exe\MH_DA_Form STM8S.out</file>
+      <file>$PROJ_DIR$\Debug\Obj\stm8s_tim2.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\stm8s_tim3.pbi</file>
+      <file>$TOOLKIT_DIR$\inc\c\stdio.h</file>
+      <file>$PROJ_DIR$\UserSTM8\Source\user_gpio.c</file>
+      <file>$TOOLKIT_DIR$\lib\dbgstm8mld.a</file>
+      <file>$PROJ_DIR$\Debug\Obj\user_eeprom.pbi</file>
+      <file>$PROJ_DIR$\FWLib\Source\stm8s_flash.c</file>
+      <file>$PROJ_DIR$\FWLib\Source\stm8s_uart2.c</file>
+      <file>$PROJ_DIR$\FWLib\Source\stm8s_clk.c</file>
+      <file>$PROJ_DIR$\User\Source\led7.c</file>
+      <file>$PROJ_DIR$\FWLib\Source\stm8s_tim3.c</file>
+      <file>$PROJ_DIR$\Main\main.c</file>
+      <file>$PROJ_DIR$\FWLib\Source\stm8s_tim2.c</file>
+      <file>$PROJ_DIR$\User\Source\set_funtion.c</file>
+      <file>$PROJ_DIR$\UserSTM8\Source\user_delay.c</file>
+      <file>$PROJ_DIR$\UserSTM8\Source\user_eeprom.c</file>
+      <file>$PROJ_DIR$\UserSTM8\Source\user_uart2.c</file>
+      <file>$PROJ_DIR$\Debug\Exe\Con_Lac_3_0.hex</file>
+      <file>$PROJ_DIR$\User\Include\led7.h</file>
+      <file>$PROJ_DIR$\FWLib\Source\stm8s_tim1.c</file>
+      <file>$PROJ_DIR$\UserSTM8\Source\user_timer.c</file>
+      <file>$PROJ_DIR$\Debug\Obj\stm8s_tim3.o</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_funtion.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\user_eeprom.o</file>
+      <file>$PROJ_DIR$\User\Source\lcd1602.c</file>
+      <file>$PROJ_DIR$\FWLib\Source\stm8s_exti.c</file>
+      <file>$TOOLKIT_DIR$\inc\c\yvals.h</file>
+      <file>$PROJ_DIR$\Main\defstm8s.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\stm8s_tim2.o</file>
+      <file>$TOOLKIT_DIR$\inc\c\xencoding_limits.h</file>
+      <file>$PROJ_DIR$\FWLib\Include\stm8s_tim3.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\MH_DA_Form STM8S.pbd</file>
+      <file>$TOOLKIT_DIR$\lib\dlstm8mln.a</file>
+      <file>$PROJ_DIR$\Debug\Obj\stm8s_uart2.o</file>
+      <file>$PROJ_DIR$\Debug\Obj\user_delay.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\user_gpio.o</file>
+      <file>$PROJ_DIR$\FWLib\Include\stm8s_flash.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\set_funtion.o</file>
+      <file>$PROJ_DIR$\Debug\Obj\user_timer.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\user_timer.o</file>
+      <file>$TOOLKIT_DIR$\inc\c\intrinsics.h</file>
+      <file>$TOOLKIT_DIR$\inc\c\string.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\stm8s_tim1.pbi</file>
+      <file>$PROJ_DIR$\UserSTM8\Include\user_eeprom.h</file>
+      <file>$TOOLKIT_DIR$\inc\c\ysizet.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\main.pbi</file>
+      <file>$TOOLKIT_DIR$\inc\c\math.h</file>
+      <file>$PROJ_DIR$\FWLib\Include\stm8s_uart2.h</file>
+      <file>$PROJ_DIR$\UserSTM8\Include\user_uart2.h</file>
+      <file>$PROJ_DIR$\FWLib\Include\stm8s_clk.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\lcd1602.pbi</file>
+      <file>$PROJ_DIR$\FWLib\Include\stm8s_tim2.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\stm8s_flash.o</file>
+      <file>$TOOLKIT_DIR$\inc\c\ymath.h</file>
+      <file>$TOOLKIT_DIR$\inc\c\DLib_Threads.h</file>
+      <file>$PROJ_DIR$\UserSTM8\Include\user_gpio.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\led7.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\stm8s_exti.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\led7.o</file>
+      <file>$PROJ_DIR$\Debug\Obj\user_uart2.pbi</file>
+      <file>$PROJ_DIR$\Main\main.h</file>
+      <file>$TOOLKIT_DIR$\inc\io_macros.h</file>
+      <file>$PROJ_DIR$\Main\defstm8s105c4.h</file>
+      <file>$PROJ_DIR$\FWLib\Include\stm8s_type.h</file>
+      <file>$TOOLKIT_DIR$\inc\c\DLib_Product.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\user_delay.o</file>
+      <file>$TOOLKIT_DIR$\inc\c\ystdio.h</file>
+      <file>$TOOLKIT_DIR$\inc\c\DLib_Defaults.h</file>
+      <file>$PROJ_DIR$\UserSTM8\Include\user_timer.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\stm8s_flash.pbi</file>
+      <file>$TOOLKIT_DIR$\lib\dlstm8mln.h</file>
+      <file>$PROJ_DIR$\FWLib\Include\stm8s_exti.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\stm8s_exti.o</file>
+      <file>$PROJ_DIR$\User\Include\lcd1602.h</file>
+      <file>$PROJ_DIR$\FWLib\Include\stm8s_gpio.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\stm8s_tim1.o</file>
+      <file>$PROJ_DIR$\FWLib\Include\stm8s_tim1.h</file>
+      <file>$TOOLKIT_DIR$\inc\c\xtgmath.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\stm8s_clk.pbi</file>
+      <file>$PROJ_DIR$\Debug\Obj\user_gpio.pbi</file>
+      <file>$PROJ_DIR$\UserSTM8\Include\user_delay.h</file>
+      <file>$TOOLKIT_DIR$\config\lnkstm8s105c4.icf</file>
+      <file>$PROJ_DIR$\FWLib\Include\stm8s_tim4.h</file>
+      <file>$PROJ_DIR$\Debug\Obj\stm8s_clk.o</file>
+      <file>$PROJ_DIR$\FWLib\Include\stm8s.h</file>
+    </outputs>
+    <file>
+      <name>$PROJ_DIR$\Debug\Exe\MH_DA_Form STM8S.out</name>
+      <outputs>
+        <tool>
+          <name>OBJCOPY</name>
+          <file> 25</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>ILINK</name>
+          <file> 89 66 2 45 91 80 60 83 36 29 41 73 31 43 47 0 40 12</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\UserSTM8\Source\user_gpio.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 87</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 43</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 4 44 49 1 37 68 55 56 74 34 61 92 35 38 88 51 59 10 54 57 79 84 63 76 26 52 75 62 78 72 85 70 69 71 90 3 48 82</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 63 68 10 4 34 75 78 72 37 62 52 74 49 54 61 85 35 70 69 57 92 71 3 82 38 90 48 55 59 79 44 84 88 56 76 51 26 1</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\FWLib\Source\stm8s_flash.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 77</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 60</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 44 92 71 3 48 57 82 38 90</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 44 92 71 3 57 82 38 90 48</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\FWLib\Source\stm8s_uart2.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 6</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 41</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 92 55 82 71 90 57 3 48 38</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 55 92 71 3 57 82 38 90 48</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\FWLib\Source\stm8s_clk.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 86</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 91</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 92 71 57 3 48 82 38 90</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 57 92 71 3 82 38 90 48</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\User\Source\led7.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 64</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 66</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 84 34 68 54 4 90 59 76 75 72 52 85 92 10 57 79 63 26 62 78 70 69 82 49 35 55 38 44 88 56 51 1 74 37 61 3 48 71</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 26 68 10 4 34 75 78 72 37 62 52 74 49 54 61 85 35 70 69 57 92 71 3 82 38 90 48 55 59 79 44 84 88 63 56 76 51 1</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\FWLib\Source\stm8s_tim3.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 9</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 29</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 3 82 92 90 38 71 48 57</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 38 92 71 3 57 82 90 48</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\Main\main.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 53</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 2</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 4 54 48 84 34 59 76 75 72 52 85 92 3 38 10 57 79 63 26 62 78 70 69 5 49 35 55 44 88 56 51 1 74 37 61 82 90 68 71</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 68 10 4 34 75 78 72 37 62 52 74 49 54 61 85 35 70 69 57 92 71 3 82 38 90 48 55 59 79 44 84 88 63 56 76 51 26 1 5</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\FWLib\Source\stm8s_tim2.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 8</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 36</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 59 71 92 3 48 57 82 38 90</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 59 92 71 3 57 82 38 90 48</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\User\Source\set_funtion.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 30</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 45</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 34 35 88 4 68 38 51 92 90 1 49 55 44 56 74 37 61 10 54 57 59 79 84 63 76 26 52 75 62 78 72 85 70 69 71 3 48 82</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 1 68 10 4 34 75 78 72 37 62 52 74 49 54 61 85 35 70 69 57 92 71 3 82 38 90 48 55 59 79 44 84 88 63 56 76 51 26</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\UserSTM8\Source\user_delay.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 42</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 73</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 63 62 34 57 52 4 68 10 79 26 78 70 69 92 54 59 84 76 75 72 85 49 35 55 38 44 88 56 51 1 74 37 61 71 90 3 48 82</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 88 68 10 4 34 75 78 72 37 62 52 74 49 54 61 85 35 70 69 57 92 71 3 82 38 90 48 55 59 79 44 84 63 56 76 51 26 1</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\UserSTM8\Source\user_eeprom.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 13</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 31</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 1 49 37 44 4 68 55 56 74 34 61 92 90 35 38 88 51 10 54 57 59 79 84 63 76 26 52 75 62 78 72 85 70 69 71 3 48 82</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 51 68 10 4 34 75 78 72 37 62 52 74 49 54 61 85 35 70 69 57 92 71 3 82 38 90 48 55 59 79 44 84 88 63 56 76 26 1</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\UserSTM8\Source\user_uart2.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 67</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 0</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 92 51 38 34 59 35 88 4 49 55 44 56 1 74 37 61 71 68 10 54 57 79 84 63 76 26 52 75 62 78 72 85 70 69 90 3 48 82</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 56 68 10 4 34 75 78 72 37 62 52 74 49 54 61 85 35 70 69 57 92 71 3 82 38 90 48 55 59 79 44 84 88 63 76 51 26 1</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\FWLib\Source\stm8s_tim1.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 50</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 83</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 92 84 71 3 48 57 82 38 90</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 84 92 71 3 57 82 38 90 48</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\UserSTM8\Source\user_timer.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 46</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 47</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 4 26 10 70 79 78 69 68 59 57 63 52 62 34 90 54 84 76 75 72 85 38 49 35 55 44 88 56 51 1 74 37 61 71 92 3 48 82</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 76 68 10 4 34 75 78 72 37 62 52 74 49 54 61 85 35 70 69 57 92 71 3 82 38 90 48 55 59 79 44 84 88 63 56 51 26 1</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\User\Source\lcd1602.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 58</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 49 26 4 3 38 88 48 57 56 52 70 69 92 68 10 35 55 63 81 34 74 37 82 90 75 62 78 72 71</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 68 10 4 34 75 78 72 37 62 52 74 49 35 70 69 57 92 71 3 82 38 90 48 55 88 63 56 81 26</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>$PROJ_DIR$\FWLib\Source\stm8s_exti.c</name>
+      <outputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 65</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 80</file>
+        </tool>
+      </outputs>
+      <inputs>
+        <tool>
+          <name>BICOMP</name>
+          <file> 92 3 71 79 48 57 82 38 90</file>
+        </tool>
+        <tool>
+          <name>ICCSTM8</name>
+          <file> 79 92 71 3 57 82 38 90 48</file>
+        </tool>
+      </inputs>
+    </file>
+    <file>
+      <name>[ROOT_NODE]</name>
+      <outputs>
+        <tool>
+          <name>ILINK</name>
+          <file> 7</file>
+        </tool>
+      </outputs>
+    </file>
+  </configuration>
+  <configuration>
+    <name>Release</name>
+    <outputs/>
+    <forcedrebuild>
+      <name>[MULTI_TOOL]</name>
+      <tool>ILINK</tool>
+    </forcedrebuild>
+  </configuration>
+</project>
+
+
